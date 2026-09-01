@@ -69,4 +69,4 @@ Wiki นี้เป็นเอกสารอ้างอิงที่ใช
 ## 📬 ติดต่อ
 
 หากพบข้อผิดพลาดในเอกสารหรือโค้ด กรุณาเปิด
-[Issue](../../issues) ใน repository นี้
+[Issue]( https://github.com/cchantra/ML-training-2Sep2026/issues/new/choose) ใน repository นี้
